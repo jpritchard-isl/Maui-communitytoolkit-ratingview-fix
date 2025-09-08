@@ -20,7 +20,7 @@ static class RatingViewDefaults
 	public const int MaximumRating = 5;
 
 	/// <summary>Maximum number of ratings.</summary>
-	public const int MaximumRatingLimit = 10;
+	public const int MaximumRatingLimit = 25;
 
 	/// <summary>Default border thickness for a rating shape.</summary>
 	public const double ShapeBorderThickness = 1.0;
